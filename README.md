@@ -12,7 +12,7 @@ Demo: https://yonaa.github.io/akar-map/demo/
 
 - **Reads** `.xlsx`, `.xlsm`, `.csv` and `.tsv`: finds the heading row, guesses dates, groups, numbers and targets, leaves out total rows, fills merged labels. Everything can be corrected on the Columns page.
 - **Map:** the selected metric in the middle, what it comes from on the left, what it feeds into on the right.
-- **Metric:** trend against target, last year or the month before, and each part's share of the shortfall.
+- **Metric:** trend against target, last year or the month before, and each part's share of the gap.
 - **Strategy:** the road from a gap to its deepest cause, with sliders for how much you close and how much passes on.
 - **Summary:** the same finding in plain sentences, plus fixes under way.
 - **Links:** suggests metrics that move together. Only links a person confirms, or that the file lists, count as causes.
