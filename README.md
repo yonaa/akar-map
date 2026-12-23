@@ -26,7 +26,9 @@ One table per sheet, one row per month and item.
 | | A `Links` sheet: Cause, Effect |
 | | An `Actions` sheet: Metric, Action, Owner, Progress, Due |
 
-A long layout with a `Metric` or `KPI` column also works. Months spread across columns do not.
+A long layout with a `Metric` or `KPI` column also works.
+
+**Months across the columns** are turned into rows when the file opens. It reads `Jan 2026`, Excel dates or plain `Jan` with the year in a title, a row above, a `Year` column or the file name; Actual and Target side by side, in a row under each month, or as separate rows; and several measures next to each other. Total, year-to-date and variance columns are left out. The Columns page says what was changed.
 
 ## What it cannot tell you
 
@@ -38,7 +40,7 @@ Shares show where a gap sits, not why it happened. Suggested links are correlati
 
 ```sh
 ./build.sh                                   # makes index.html, one file, no dependencies
-JSDOM_PATH=/path/to/jsdom node smoke.js      # 54 checks
+JSDOM_PATH=/path/to/jsdom node smoke.js      # 72 checks
 ```
 
 Font: Libre Franklin, SIL Open Font License.
