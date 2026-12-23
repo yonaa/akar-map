@@ -1,0 +1,44 @@
+# Akar Map
+
+Drop in an Excel file and see where a gap comes from. *Akar* is Indonesian for root.
+
+Live: https://yonaa.github.io/akar-map/
+
+**The sample is fictional.** Tirta Karsa and every number in `sample.xlsx` are invented. Files you open stay in your browser and are never uploaded.
+
+## What it does
+
+- **Reads** `.xlsx`, `.xlsm`, `.csv` and `.tsv`: finds the heading row, guesses dates, groups, numbers and targets, leaves out total rows, fills merged labels. Everything can be corrected on the Columns page.
+- **Map:** the selected metric in the middle, what it comes from on the left, what it feeds into on the right.
+- **Metric:** trend against target, last year or the month before, and each part's share of the shortfall.
+- **Strategy:** the road from a gap to its deepest cause, with sliders for how much you close and how much passes on.
+- **Summary:** the same finding in plain sentences, plus fixes under way.
+- **Links:** suggests metrics that move together. Only links a person confirms, or that the file lists, count as causes.
+
+## What your file needs
+
+One table per sheet, one row per month and item.
+
+| Needed | Helps |
+|---|---|
+| One or more number columns | A date column |
+| One or more group columns (region, product…) | A target column per number, e.g. `Revenue target` |
+| | A `Links` sheet: Cause, Effect |
+| | An `Actions` sheet: Metric, Action, Owner, Progress, Due |
+
+A long layout with a `Metric` or `KPI` column also works. Months spread across columns do not.
+
+## What it cannot tell you
+
+Shares show where a gap sits, not why it happened. Suggested links are correlations and may be coincidence. "Passes on" is a straight-line estimate. Averages count every row equally.
+
+## Files
+
+`src/engine.js` file reading and all calculations · `src/app.js` interface · `sample.py` makes the sample workbook
+
+```sh
+./build.sh                                   # makes index.html, one file, no dependencies
+JSDOM_PATH=/path/to/jsdom node smoke.js      # 54 checks
+```
+
+Font: Libre Franklin, SIL Open Font License.
