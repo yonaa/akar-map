@@ -54,10 +54,37 @@ ol.g{list-style:none;padding:0;counter-reset:n}ol .c{counter-increment:n}ol .c::
 .end p{max-width:60ch;margin-top:14px}
 footer{padding:32px 0 48px;font-size:14px;color:var(--muted)}
 @media(max-width:800px){.f,.g{grid-template-columns:1fr}.f{gap:20px}.hero .btn{width:100%}}
+#th{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;margin-left:auto;padding:0;background:none;border:1px solid var(--line);border-radius:10px;color:var(--text);cursor:pointer}
+.logo{white-space:nowrap}@media(max-width:480px){header .w{gap:8px}.btn.s{padding:0 12px}}
+#th:hover{border-color:var(--accent);color:var(--accent)}
+#th:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 </style>
+<script>
+(() => {
+  const K = 'intro-theme', Q = '(prefers-color-scheme:light)', os = matchMedia(Q), rules = [...document.styleSheets].flatMap(s => [...s.cssRules]).filter(r => r.media && /prefers-color-scheme/.test(r.media.mediaText));
+  const saved = () => { try { return localStorage.getItem(K); } catch { return null; } };
+  let now = saved();
+  const light = () => now ? now === 'light' : os.matches;
+  const set = () => {
+    const m = now ? (now === 'light' ? 'all' : 'not all') : Q;
+    rules.forEach(r => { r.media.mediaText = m; });
+    document.querySelectorAll('picture source').forEach(s => { if (s.media !== m) s.media = m; });
+    const b = document.getElementById('th'); if (!b) return;
+    if (b.dataset.l === String(light())) return; b.dataset.l = light();
+    b.setAttribute('aria-label', light() ? 'Ganti ke mode gelap' : 'Ganti ke mode terang'); b.title = b.getAttribute('aria-label');
+    b.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${light() ? '<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.500z"/>' : '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/>'}</svg>`;
+  };
+  set();
+  new MutationObserver((_, o) => { set(); if (document.readyState !== 'loading') o.disconnect(); }).observe(document, { childList: true, subtree: true });
+  addEventListener('DOMContentLoaded', () => { set(); document.getElementById('th').onclick = () => { now = light() ? 'dark' : 'light'; try { localStorage.setItem(K, now); } catch { } set(); }; });
+  addEventListener('pageshow', e => { if (e.persisted) { now = saved(); set(); } });
+  addEventListener('storage', e => { if (e.key === K) { now = saved(); set(); } });
+  os.addEventListener('change', set);
+})();
+</script>
 </head>
 <body>
-<header><div class="w"><span class="logo"><svg width="26" height="26" style="color:var(--accent)" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><circle cx="16" cy="7" r="4"></circle><circle cx="6" cy="25" r="4"></circle><circle cx="26" cy="25" r="4"></circle><path d="M16 11v6M16 17L8 22M16 17l8 5"></path></svg>Akar Map</span><a class="btn s" href="demo/">Buka demo</a></div></header>
+<header><div class="w"><span class="logo"><svg width="26" height="26" style="color:var(--accent)" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><circle cx="16" cy="7" r="4"></circle><circle cx="6" cy="25" r="4"></circle><circle cx="26" cy="25" r="4"></circle><path d="M16 11v6M16 17L8 22M16 17l8 5"></path></svg>Akar Map</span><button id="th" type="button" aria-label="Ganti mode terang atau gelap"></button><a class="btn s" href="demo/">Buka demo</a></div></header>
 <main>
 <div class="w hero">
   <h1>Dari file Excel ke peta penyebab, dalam hitungan menit</h1>
