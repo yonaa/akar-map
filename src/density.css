@@ -1,0 +1,17 @@
+/* Spacing. Comfort = the styles above. Compact = html.compact, set by density.js for mouse users on wide windows only. */
+.compact body{font-size:14px;line-height:1.4}
+.compact .btn,.compact .ghost,.compact .dd,.compact .dd.scn,.compact .search,.compact .field input:not([type=checkbox]):not([type=radio]),.compact .field select,.compact select,.compact .tabs button,.compact .tabs2 a{min-height:36px}
+.compact .search{height:36px;font-size:14px}.compact .ghost{width:36px;height:36px}.compact .btn{padding:0 12px}
+.compact .field input,.compact .field select,.compact .field textarea{font-size:14px}
+.compact .btn.sm,.compact .dd.sm,.compact .chip,.compact .sg button,.compact #nav a,.compact .mainnav a,.compact .tbl select{min-height:32px}
+.compact .ghost.sm{width:32px;height:32px;min-height:32px}
+.compact .pop button{min-height:32px;padding:6px 12px}.compact .pop .chk{min-height:32px;padding:4px 12px}
+.compact #top{padding-top:6px;padding-bottom:6px}.compact #view{padding-top:15px;padding-bottom:40px;gap:15px}
+.compact .title h1{font-size:24px}.compact h2{font-size:16px}.compact h3{font-size:15px}
+.compact .card{padding:15px;gap:10px}
+.compact .kpis{gap:10px}.compact .kpi{padding:10px 15px;gap:4px}.compact .kpi .v{font-size:24px}
+.compact .tbl td{padding:4px 10px;height:36px}.compact .tbl th{padding:6px 10px}
+.compact .steps button{min-height:36px;padding:4px 10px}.compact .dc{padding:8px 0}
+.compact .lines .ln{padding:6px 0}.compact .oc{padding:8px 12px}.compact .inv{padding:20px;gap:15px}
+.compact .qs button,.compact .qs input{height:34px}.compact .tbl input.q{min-height:32px;font-size:14px}
+.compact .kcol{padding:8px}.compact .kcard{padding:8px;gap:4px}
