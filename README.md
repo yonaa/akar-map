@@ -2,7 +2,9 @@
 
 Drop in an Excel file and see where a gap comes from. *Akar* is Indonesian for root.
 
-Live: https://yonaa.github.io/akar-map/
+Introduction: https://yonaa.github.io/akar-map/
+
+Demo: https://yonaa.github.io/akar-map/demo/
 
 **The sample is fictional.** Tirta Karsa and every number in `sample.xlsx` are invented. Files you open stay in your browser and are never uploaded.
 
@@ -39,7 +41,7 @@ Shares show where a gap sits, not why it happened. Suggested links are correlati
 `src/engine.js` file reading and all calculations · `src/app.js` interface · `sample.py` makes the sample workbook
 
 ```sh
-./build.sh                                   # makes index.html, one file, no dependencies
+./build.sh                                   # makes demo/index.html, one file, no dependencies
 JSDOM_PATH=/path/to/jsdom node smoke.js      # 72 checks
 ```
 
