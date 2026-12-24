@@ -47,6 +47,8 @@ JSDOM_PATH=/path/to/jsdom node smoke.js      # 72 checks
 
 Font: Libre Franklin, SIL Open Font License.
 
+Motion: the light pulse and rolling number follow ideas from [React Bits](https://reactbits.dev) (David Haz, MIT + Commons Clause), rewritten without React. They stay off when the device asks for reduced motion.
+
 ## Spacing
 
 Comfort or Compact, in the same menu as the theme. Compact is the default with a mouse on a wide window; touch screens start on Comfort and phones always use it. Test: `node smoke-density.js`.
