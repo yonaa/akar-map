@@ -7,13 +7,13 @@
 <title>Akar Map</title>
 <meta name="claude:search" content="Opens an Excel or CSV file in the browser and turns it into a radial root-cause map: actual against target, where each gap comes from by region, product or any other column, trends, a strategy chain with sliders, and a written summary. Suggests links between metrics from history and waits for a person to confirm them. Comes with a fictional sample workbook. Time Blocking style, dark or light.">
 <meta name="description" content="Drop in an Excel file and see where the gap comes from. The file stays in your browser.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%2353a6a2' stroke-width='3'%3E%3Ccircle cx='16' cy='7' r='4'/%3E%3Ccircle cx='6' cy='25' r='4'/%3E%3Ccircle cx='26' cy='25' r='4'/%3E%3Cpath d='M16 11v6M16 17L8 22M16 17l8 5'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23f58020' stroke-width='3'%3E%3Ccircle cx='16' cy='7' r='4'/%3E%3Ccircle cx='6' cy='25' r='4'/%3E%3Ccircle cx='26' cy='25' r='4'/%3E%3Cpath d='M16 11v6M16 17L8 22M16 17l8 5'/%3E%3C/svg%3E">
 <style>
-/* TB style: black/#1a1a1a or white/#f5f5f5, teal accent outline buttons, Libre Franklin only */
-:root{color-scheme:dark;--canvas:#000;--surface:#1a1a1a;--raised:#292929;--track:#414141;--line:#292929;--line2:#414141;--text:#e5e5e5;--strong:#fff;--muted:#9a9a9a;--accent:#53a6a2;--asoft:rgba(83,166,162,.2);--danger:#e8736b;--dsoft:rgba(198,58,50,.22);--warn:#d9b52a;--wsoft:rgba(198,167,14,.2);--nsoft:rgba(255,255,255,.08);--up:#4cc061;--usoft:rgba(35,134,50,.25);
---h-grey:#9a9a9a;--h-blue:#6fb0f0;--h-orange:#e0a24a;--h-indigo:#9897f0;--h-purple:#c88be6;--h-green:#4cc061;--h-red:#e8736b}
-.light{color-scheme:light;--canvas:#fff;--surface:#f5f5f5;--raised:#fff;--track:#e5e5e5;--line:#e5e5e5;--line2:#d2d2d4;--text:#1a1a1a;--strong:#000;--muted:#5e5e5e;--accent:#2b7b77;--asoft:rgba(83,166,162,.18);--danger:#b3322b;--dsoft:rgba(198,58,50,.12);--warn:#7d6300;--wsoft:rgba(198,167,14,.18);--nsoft:rgba(0,0,0,.06);--up:#1f7f2e;--usoft:rgba(35,134,50,.14);
---h-grey:#616163;--h-blue:#0c5eb0;--h-orange:#8b580a;--h-indigo:#4d4cb3;--h-purple:#8441a5;--h-green:#1e722b;--h-red:#aa322b}
+/* TB style: black/#1a1a1a or white/#f5f5f5, orange accent outline buttons, Libre Franklin only */
+:root{color-scheme:dark;--canvas:#000;--surface:#1a1a1a;--raised:#292929;--track:#414141;--line:#292929;--line2:#414141;--text:#e5e5e5;--strong:#fff;--muted:#9a9a9a;--accent:#f58020;--asoft:rgba(245,128,32,.2);--danger:#f27084;--dsoft:rgba(214,40,80,.22);--warn:#e6c832;--wsoft:rgba(214,190,20,.2);--nsoft:rgba(255,255,255,.08);--up:#4cc061;--usoft:rgba(35,134,50,.25);
+--h-grey:#9a9a9a;--h-blue:#6fb0f0;--h-orange:#e6c832;--h-indigo:#9897f0;--h-purple:#c88be6;--h-green:#4cc061;--h-red:#f27084}
+.light{color-scheme:light;--canvas:#fff;--surface:#f5f5f5;--raised:#fff;--track:#e5e5e5;--line:#e5e5e5;--line2:#d2d2d4;--text:#1a1a1a;--strong:#000;--muted:#5e5e5e;--accent:#a84b00;--asoft:rgba(245,128,32,.18);--danger:#b0153f;--dsoft:rgba(214,40,80,.12);--warn:#6b5900;--wsoft:rgba(214,190,20,.18);--nsoft:rgba(0,0,0,.06);--up:#1f7f2e;--usoft:rgba(35,134,50,.14);
+--h-grey:#616163;--h-blue:#0c5eb0;--h-orange:#6b5900;--h-indigo:#4d4cb3;--h-purple:#8441a5;--h-green:#1e722b;--h-red:#b0153f}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--canvas);color:var(--text);font:15px/1.45 'Libre Franklin',system-ui,sans-serif;overflow-x:clip}
 button,input,select,textarea{font:inherit;color:inherit}
