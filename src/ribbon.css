@@ -1,5 +1,5 @@
 /* Ribbon: one metric over time, see ribbon.js */
-.rb{--ink:var(--accent);--bg:var(--surface);container-type:inline-size;display:block;min-width:0;font-variant-numeric:tabular-nums}
+.rb{--ink:var(--accent-g);--bg:var(--surface);container-type:inline-size;display:block;min-width:0;font-variant-numeric:tabular-nums}
 .rb-h{display:flex;align-items:flex-end;justify-content:space-between;gap:6px 15px;flex-wrap:wrap;margin-bottom:22px}
 .rb-v{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.rb-n{display:inline-grid;font-size:32px;line-height:40px;font-weight:600;color:var(--strong);white-space:pre}
 .rb-n>*{grid-area:1/1}.rb-n>[data-w]::before{content:attr(data-w);visibility:hidden}
@@ -10,7 +10,7 @@
 .rb-c .rb-up{background:var(--usoft);color:var(--up)}.rb-c .rb-dn{background:var(--dsoft);color:var(--danger)}
 .rb-b{display:flex;gap:13px;margin-bottom:36px}
 .rb-p{position:relative;flex:1;min-width:0;height:var(--rb-h,200px);touch-action:pan-y;cursor:crosshair;border-radius:4px;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
-.rb-p:focus-visible{outline:2px solid var(--accent);outline-offset:6px}.rb-p:focus:not(:focus-visible),.rb-p[data-pt]{outline:none}
+.rb-p:focus-visible{outline:2px solid var(--accent-g);outline-offset:6px}.rb-p:focus:not(:focus-visible),.rb-p[data-pt]{outline:none}
 .rb-g{position:absolute;left:0;right:0;height:1px;background:repeating-linear-gradient(90deg,var(--line2) 0 3px,transparent 3px 7px)}.rb-g.z{background:var(--line2)}
 .rb-p svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;fill:none;stroke-width:2.25;stroke-linecap:round;stroke-linejoin:round}
 .rb-p path{vector-effect:non-scaling-stroke}.rb-p .off{stroke:var(--ink);opacity:.3}.rb-p .on{stroke:var(--ink)}.rb-p .rf{stroke:var(--h-grey,var(--muted));stroke-width:1.5}
